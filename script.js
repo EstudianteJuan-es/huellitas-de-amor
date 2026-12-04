@@ -17,10 +17,17 @@ function mostrarCuriosidad() {
 
     ];
 
+    // Elegimos una curiosidad al azar
+
     const numero = Math.floor(Math.random() * curiosidades.length);
 
+    // Buscamos el apartado donde aparecerá
+
     const mensaje = document.getElementById("curiosidad");
+
+    // Mostramos la curiosidad
 
     mensaje.innerText = curiosidades[numero];
 
 }
+
