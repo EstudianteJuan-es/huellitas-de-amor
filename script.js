@@ -1,27 +1,26 @@
 
-function cambiarMensaje() {
+function mostrarCuriosidad() {
 
-    const consejos = [
-        "🐾 Recuerda proporcionar siempre agua limpia y fresca a tu mascota.",
+    const curiosidades = [
 
-        "🐶 Los perros necesitan paseos y ejercicio diariamente.",
+        "🐶 Los perros tienen un sentido del olfato muy desarrollado.",
 
-        "🐱 Los gatos necesitan un arenero limpio y un espacio tranquilo.",
+        "🐱 Los gatos utilizan sus bigotes para percibir su entorno.",
 
-        "❤️ Dedica tiempo a jugar y compartir momentos con tu mascota.",
+        "🐶 Los perros pueden aprender diferentes órdenes mediante el entrenamiento positivo.",
 
-        "🩺 No olvides realizar revisiones veterinarias periódicas.",
+        "🐱 Los gatos pasan muchas horas descansando durante el día.",
 
-        "🥣 Cada mascota necesita una alimentación adecuada a sus necesidades."
+        "❤️ Tanto los perros como los gatos necesitan atención, cariño y cuidados.",
+
+        "🐾 Cada mascota tiene su propia personalidad y forma de comunicarse."
+
     ];
 
-    const numero = Math.floor(Math.random() * consejos.length);
+    const numero = Math.floor(Math.random() * curiosidades.length);
 
-    const mensaje = document.getElementById("mensaje-interactivo");
+    const mensaje = document.getElementById("curiosidad");
 
-    mensaje.innerText = consejos[numero];
+    mensaje.innerText = curiosidades[numero];
 
-    mensaje.style.color = "#d887a5";
-
-    mensaje.style.fontWeight = "bold";
 }
